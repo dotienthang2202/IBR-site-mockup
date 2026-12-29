@@ -1,0 +1,25 @@
+/* Shared styles. Most styles are written on the elements themselves. */
+body { margin: 0; font-family: Poppins, sans-serif; }
+[hidden] { display: none !important; }
+a { color: #005f69; }
+a:hover { color: #b84300; }
+:focus-visible { outline: 3px solid #fd6916; outline-offset: 2px; }
+.t { border-collapse: separate; border-spacing: 0; overflow: clip; border-top: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; }
+.submenu a:hover { background: #b9cdd0; }
+.nav-button { display: none; }
+
+/* Small screens */
+@media (max-width: 860px) {
+  .side { order: 2; }
+}
+@media (max-width: 760px) {
+  header > div:first-child { padding: 16px 20px !important; }
+  .nav-button { display: block; width: 100%; min-height: 52px; border: 0; border-bottom: 1px solid #c0c0c0; background: #eef4f5; color: #005f69; font: 700 17px Poppins, sans-serif; cursor: pointer; }
+  .main-menu { display: none !important; }
+  .main-menu.open { display: block !important; padding: 8px 12px 16px !important; }
+  .main-menu .menu-item { display: flex !important; flex-wrap: wrap; justify-content: space-between; border-bottom: 1px solid #dfe7e8; }
+  .main-menu .menu-toggle { width: 48px !important; }
+  .main-menu .submenu { position: static !important; width: 100% !important; max-width: none !important; box-shadow: none !important; }
+  main, aside { overflow-wrap: anywhere; }
+  footer { padding: 36px 20px 40px !important; }
+}
